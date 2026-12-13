@@ -6,7 +6,8 @@ Bem-vindo(a) ao repositório do projeto **Telco Customer Churn**! Aqui reunimos 
 
 ---
 
-![alt text](<gatinho criando.gif>)
+<img width="500" height="250" alt="gatinho criando" src="https://github.com/user-attachments/assets/437dd1a4-3084-4146-a603-6b4445a68875" />
+
 
 ## 🌟 Visão Geral do Projeto
 
