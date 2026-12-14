@@ -270,7 +270,7 @@ O notebook reúne explicações conceituais, implementação prática, experimen
 
 ---
 
-## 👩‍💻 Autoria
+## 👩🏽‍💻 Autoria
 
 Material desenvolvido para a disciplina **Fundamentos de IA e AI Engineering**.
 
